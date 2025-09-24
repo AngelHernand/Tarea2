@@ -6,6 +6,23 @@ Una aplicación Flutter inmersiva que permite explorar las principales civilizac
 
 Esta aplicación educativa ofrece una experiencia interactiva para conocer las civilizaciones prehispánicas de México, sus regiones culturales y sitios arqueológicos más importantes. Utiliza navegación jerárquica, animaciones creativas y una interfaz visualmente atractiva.
 
+## 📸 Capturas de Pantalla
+
+### Pantalla Principal - Mapa de Regiones
+![Mapa Principal](screenshots/02_main_map.png)
+
+### Selección de Región
+![Región Seleccionada](screenshots/03_region_selected.png)
+
+### Timeline de Civilizaciones
+![Timeline de Civilizaciones](screenshots/04_civilizations_timeline.png)
+
+### Sitios Arqueológicos
+![Sitios Arqueológicos](screenshots/05_archaeological_sites.png)
+
+### Galería de Artefactos
+![Galería de Artefactos](screenshots/06_artifacts_gallery.png)
+
 ## 🏗️ Estructura de la Aplicación
 
 ### Nivel 1: 🗺️ Mapa de Regiones Culturales
